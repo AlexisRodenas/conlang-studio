@@ -1,5 +1,7 @@
 # Conlang Studio
 
+[![Tests](https://github.com/AlexisRodenas/conlang-studio/actions/workflows/tests.yml/badge.svg)](https://github.com/AlexisRodenas/conlang-studio/actions/workflows/tests.yml)
+
 **Desktop tool to build constructed languages · Outil pour créer des langues inventées**
 
 ![Translator](docs/trans.png)
