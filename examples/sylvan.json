@@ -1,0 +1,39 @@
+{
+  "name": "Sylvan",
+  "phonology": {
+    "consonants": ["l", "n", "m", "r", "s", "θ", "ʃ", "v", "w", "t", "k"],
+    "vowels": ["a", "e", "i", "o", "ai", "ae"],
+    "syllable_patterns": ["CV", "CVC", "V", "CVV"]
+  },
+  "orthography": {
+    "map": {
+      "θ": "th",
+      "ʃ": "sh",
+      "ae": "æ"
+    }
+  },
+  "morphology": {
+    "noun_plural_suffix": "-ri",
+    "verb_past_suffix": "-eth"
+  },
+  "syntax": {
+    "basic_word_order": "VSO",
+    "sentence_templates": [
+      "{V} {S} {O}",
+      "{V} {S}"
+    ]
+  },
+  "lexicon": [
+    {"form": "elin", "pos": "noun", "fr": "étoile", "en": "star", "notes": "Also used for distant lights."},
+    {"form": "thaela", "pos": "noun", "fr": "forêt", "en": "forest", "notes": ""},
+    {"form": "mir", "pos": "noun", "fr": "eau", "en": "water", "notes": ""},
+    {"form": "sael", "pos": "noun", "fr": "ami", "en": "friend", "notes": ""},
+    {"form": "vena", "pos": "verb", "fr": "voir", "en": "see", "notes": ""},
+    {"form": "lothi", "pos": "verb", "fr": "chanter", "en": "sing", "notes": ""},
+    {"form": "kai", "pos": "pron", "fr": "je", "en": "i", "notes": ""},
+    {"form": "nai", "pos": "pron", "fr": "tu", "en": "you", "notes": ""},
+    {"form": "shira", "pos": "adj", "fr": "ancien", "en": "old", "notes": ""},
+    {"form": "a", "pos": "det", "fr": "la", "en": "the", "notes": ""},
+    {"form": "a", "pos": "det", "fr": "le", "en": "the", "notes": ""}
+  ]
+}
