@@ -16,11 +16,11 @@ Conlang Studio helps worldbuilders and game masters design a language for their 
 
 ### Features
 
-- **Phonology & orthography**: consonants, vowels, syllable patterns (`CV`, `CVC`…), and spelling rules (`θ=th`, `ʃ=sh`). Spelling is applied in a single pass, longest phonemes first, so digraphs work and rules never chain.
-- **Word generator**: random words that follow the language's sounds and syllables; add the ones you like to the lexicon.
-- **Lexicon**: words with part of speech, French and English glosses and notes; CSV export.
-- **Morphology & syntax**: plural and past suffixes, basic word order (SOV, SVO, VSO…), sentence composer.
-- **Translator**: French / English ↔ constructed language through the lexicon, with an interlinear gloss.
+- Phonology & orthography: consonants, vowels, syllable patterns (`CV`, `CVC`…), and spelling rules (`θ=th`, `ʃ=sh`). Spelling is applied in a single pass, longest phonemes first, so digraphs work and rules never chain.
+- Word generator: random words that follow the language's sounds and syllables; add the ones you like to the lexicon.
+- Lexicon: words with part of speech, French and English glosses and notes; CSV export.
+- Morphology & syntax: plural and past suffixes, basic word order (SOV, SVO, VSO…), sentence composer.
+- Translator: French / English ↔ constructed language through the lexicon, with an interlinear gloss.
 - Projects saved as readable JSON. An example language, *Sylvan*, is in `examples/`.
 
 ![Lexicon](docs/lex.png)
@@ -57,11 +57,11 @@ Conlang Studio aide les créateurs d'univers et les MJ à concevoir une langue p
 
 ### Fonctionnalités
 
-- **Phonologie et orthographe** : consonnes, voyelles, structures de syllabes (`CV`, `CVC`…) et règles d'écriture (`θ=th`, `ʃ=sh`). L'orthographe s'applique en une seule passe, les phonèmes les plus longs d'abord : les digrammes fonctionnent et les règles ne s'enchaînent jamais.
-- **Générateur de mots** : des mots aléatoires qui respectent les sons et les syllabes de la langue ; on ajoute au lexique ceux qui plaisent.
-- **Lexique** : mots avec nature, traduction française et anglaise et notes ; export CSV.
-- **Morphologie et syntaxe** : suffixes du pluriel et du passé, ordre des mots (SOV, SVO, VSO…), composition de phrases.
-- **Traducteur** : français / anglais ↔ langue inventée grâce au lexique, avec glose interlinéaire.
+- Phonologie et orthographe : consonnes, voyelles, structures de syllabes (`CV`, `CVC`…) et règles d'écriture (`θ=th`, `ʃ=sh`). L'orthographe s'applique en une seule passe, les phonèmes les plus longs d'abord : les digrammes fonctionnent et les règles ne s'enchaînent jamais.
+- Générateur de mots : des mots aléatoires qui respectent les sons et les syllabes de la langue ; on ajoute au lexique ceux qui plaisent.
+- Lexique : mots avec nature, traduction française et anglaise et notes ; export CSV.
+- Morphologie et syntaxe : suffixes du pluriel et du passé, ordre des mots (SOV, SVO, VSO…), composition de phrases.
+- Traducteur : français / anglais ↔ langue inventée grâce au lexique, avec glose interlinéaire.
 - Projets enregistrés en JSON lisible. Une langue d'exemple, le *Sylvan*, est dans `examples/`.
 
 ### Lancer l'outil

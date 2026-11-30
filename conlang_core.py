@@ -12,7 +12,7 @@ WORD_ORDERS = ('SOV', 'SVO', 'VSO', 'VOS', 'OSV', 'OVS')
 PARTS_OF_SPEECH = ('noun', 'verb', 'adj', 'adv', 'det', 'pron', 'prep', 'num', 'conj')
 
 
-# ——— Data model ———
+# --- Data model ---
 @dataclass
 class Morphology:
     noun_plural_suffix: str = "-i"
@@ -88,7 +88,7 @@ class Project:
         return Project.from_dict(json.loads(Path(path).read_text(encoding='utf-8')))
 
 
-# ——— Engine ———
+# --- Engine ---
 class ConlangEngine:
     def __init__(self, project: Project, rng: random.Random = None):
         self.p = project

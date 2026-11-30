@@ -29,7 +29,7 @@ class ConlangStudio(tk.Tk):
         self._build_ui()
         self._update_title()
 
-    # ——— Menu ———
+    # --- Menu ---
     def _build_menu(self):
         m = tk.Menu(self)
         filem = tk.Menu(m, tearoff=0)
@@ -66,7 +66,7 @@ class ConlangStudio(tk.Tk):
         self._build_grammar_tab()
         self._build_trans_tab()
 
-    # ——— Keeping the project in sync with the form fields ———
+    # --- Keeping the project in sync with the form fields ---
     def sync_from_ui(self) -> None:
         """Copy every field of the window into the project.
 
@@ -97,7 +97,7 @@ class ConlangStudio(tk.Tk):
         suffix = f"  [{Path(self.current_path).name}]" if self.current_path else ""
         self.title(f"{APP_NAME} — {self.project.name}{suffix}")
 
-    # ——— Phonology tab ———
+    # --- Phonology tab ---
     def _build_phono_tab(self):
         f = self.tab_phono
         pad = {'padx': 8, 'pady': 6}
@@ -133,7 +133,7 @@ class ConlangStudio(tk.Tk):
         self._update_title()
         messagebox.showinfo("Applied", "Settings updated.")
 
-    # ——— Word generator tab ———
+    # --- Word generator tab ---
     def _build_gen_tab(self):
         f = self.tab_gen
         pad = {'padx': 8, 'pady': 6}
@@ -191,7 +191,7 @@ class ConlangStudio(tk.Tk):
         self.refresh_lexicon()
         messagebox.showinfo("Added", f"{len(sel)} item(s) added to lexicon.")
 
-    # ——— Lexicon tab ———
+    # --- Lexicon tab ---
     def _build_lex_tab(self):
         f = self.tab_lex
         pad = {'padx': 8, 'pady': 6}
@@ -287,7 +287,7 @@ class ConlangStudio(tk.Tk):
         ttk.Button(win, text="Save", command=save).grid(row=len(labels), column=1, sticky='e', padx=6, pady=8)
         win.bind('<Return>', lambda _e: save())
 
-    # ——— Morphology / syntax tab ———
+    # --- Morphology / syntax tab ---
     def _build_grammar_tab(self):
         f = self.tab_grammar
         pad = {'padx': 8, 'pady': 6}
@@ -353,7 +353,7 @@ class ConlangStudio(tk.Tk):
             roles['Adj'] = (self.var_adj.get().strip(), 'adj', set())
         self.lbl_out.configure(text=f"→ {self.engine.linearize(roles)}")
 
-    # ——— Translator tab ———
+    # --- Translator tab ---
     def _build_trans_tab(self):
         f = self.tab_trans
         pad = {'padx': 8, 'pady': 6}
@@ -391,7 +391,7 @@ class ConlangStudio(tk.Tk):
         self.txt_out.insert('1.0', f"{result['output']}\n\nInterlinear gloss:\nSRC: {result['source']}\n"
                                    f"POS: {result['pos']}\n")
 
-    # ——— Files ———
+    # --- Files ---
     def new_project(self):
         if not messagebox.askyesno("New Project", "Discard current project and create a new one?"):
             return
